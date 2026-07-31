@@ -1,0 +1,2 @@
+d7:baseKey16:
+ 5:codec3:aac10:durationMsi2106792e5:flagsi1e8:loudnessd1:Ii31775e5:LRAHii34093e5:LRALoi26698e3:MHii42693e3:MLoi156ee8:origHash16:ù YxI12:segmentCounti2063e8:segments16504:6V
